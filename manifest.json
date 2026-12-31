@@ -1,0 +1,108 @@
+{
+  "archive_url": "https://qarena.ai/proofs/cubict/t-cubic-p1000/cubict-independent-dsouvage-20261230.zip",
+  "archive": {
+    "sha256": "46ebc9bb8df6a9e6a2cfd7b7ee7e60eca5f43ddc40dd7bd0171eb930f7beae8d",
+    "bytes": 133067
+  },
+  "instances": [
+    {
+      "instance": "cubict/t-cubic-p1000",
+      "title": "Cubic T-state distillation",
+      "result": "15 noisy T states",
+      "url": "https://qarena.ai/b/cubict/leaderboard?i=t-cubic-p1000",
+      "proof": "https://qarena.ai/proofs/cubict/t-cubic-p1000/cubict-independent-dsouvage-20261230.zip",
+      "date": "2026-12-30",
+      "method": "Verifier-specific reduction, exact C++/Python exhaustive certificate & Lean 4.36.0 arithmetic"
+    }
+  ],
+  "files": {
+    "cubict-independent/Cubic.lean": {
+      "bytes": 2622,
+      "sha256": "0daa90b89d81db550de5e96e75d9df32793397d0ed876bc7dd9f4ef8ecbcf9a9"
+    },
+    "cubict-independent/LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "cubict-independent/NOTICE": {
+      "bytes": 222,
+      "sha256": "b1110284e878868a8b71e20b33e173cb886070d6c8d96c04a6b59ef394fe2bb8"
+    },
+    "cubict-independent/README.md": {
+      "bytes": 3792,
+      "sha256": "dfc06140da7a1a4ff19dab58821c1b747021fa7b6c27d8341db6064548cbcfa1"
+    },
+    "cubict-independent/census/controls.py": {
+      "bytes": 3302,
+      "sha256": "4e0669254b77c15ef4c7e3f590ad55d5125b6ef871be702b1f75ffcf8e2235c3"
+    },
+    "cubict-independent/census/masses.py": {
+      "bytes": 4114,
+      "sha256": "9f55dba84523d888798c16454e63e621524cfbc872b91f74619b488586f43874"
+    },
+    "cubict-independent/census/orbits.cpp": {
+      "bytes": 5075,
+      "sha256": "9267ec49e7f25feea418a62f9551f6afb657e4cf9550149d9902130a84d804c1"
+    },
+    "cubict-independent/census/orbits.txt": {
+      "bytes": 227120,
+      "sha256": "4807b47022c7024c19f02c58df79ac2b39c8d057341cea9f704135edeee23d91"
+    },
+    "cubict-independent/census/phases.cpp": {
+      "bytes": 13836,
+      "sha256": "2c29342c6aff55c31bf58a2c95645e8a9d6b8029eba69aad76109b879b1ce75b"
+    },
+    "cubict-independent/census/projections.py": {
+      "bytes": 4079,
+      "sha256": "c28e55a8f749708af8100e6e2fac948767fb663d44cf5e887e818cf2018b17eb"
+    },
+    "cubict-independent/census/projections.txt": {
+      "bytes": 26727,
+      "sha256": "2ebb163f93c6606b26b7c8e4c99bc82c4347a25f45ced86f2b5b966f3d707b9b"
+    },
+    "cubict-independent/census/screen.cpp": {
+      "bytes": 10443,
+      "sha256": "4c16eb2132e4094d3a1130a8c55748f781cbee0f4789da51c5cf2afd5ca32264"
+    },
+    "cubict-independent/census/screened.txt": {
+      "bytes": 111889,
+      "sha256": "3f502b6e9e429ba18158889f4a32094a565a86547b8f80a47e69f83bfbbc0e23"
+    },
+    "cubict-independent/census/search.txt": {
+      "bytes": 11816,
+      "sha256": "d2b4102a21f5d7b092ea06a6662d7f174d1c9f77f331e70543305aaa392d805c"
+    },
+    "cubict-independent/census/supports.cpp": {
+      "bytes": 9210,
+      "sha256": "ffb85532ae278cc2c36e916e5cd7b4717d0c6758bf4869eb53a5988454067537"
+    },
+    "cubict-independent/census/supports.txt": {
+      "bytes": 408565,
+      "sha256": "b6f9864016efa53f3f40662077c0864117121bdcf403f0dc5559bfc8e3da1b2a"
+    },
+    "cubict-independent/check.py": {
+      "bytes": 5029,
+      "sha256": "48fa00da39b8e2270aef1c7c06c252e6be087e3e71bbd4986195ca8af8a854f2"
+    },
+    "cubict-independent/exclusion.md": {
+      "bytes": 21630,
+      "sha256": "50402db2659b6041fe9d0b9ec7f6003b3a393bdf11a18b8828183c0fef2f1925"
+    },
+    "cubict-independent/lean-toolchain": {
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    "cubict-independent/proof.md": {
+      "bytes": 7238,
+      "sha256": "25f3041e18d2c04065f16f75e1911c815e42a7fa347173a2f54238d2333ed93f"
+    },
+    "cubict-independent/replay.py": {
+      "bytes": 3080,
+      "sha256": "8b78cc5f327e16e49abe5896726803f425ceb98bac89c588e610f7533a5555b7"
+    },
+    "cubict-independent/t-cubic-p1000.json": {
+      "bytes": 353,
+      "sha256": "78999301de36e35c2019f1b4d94e41da771a35a7abcd7976a5eb993713b35afc"
+    }
+  }
+}
